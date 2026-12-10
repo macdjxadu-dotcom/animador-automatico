@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-10T13:51:00",
+ "quando": "2026-12-10T13:55:05",
  "google": "ok",
  "cloudflare": "erro: HTTP 401: {\"success\":false,\"errors\":[{\"code\":10000,\"message\":\"Authentication error\"}],\"messages\":[],\"result\":null}\n",
  "instagram": "faltando"
